@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/voxa-self-hosted-microblogging-social-network-php-script/sitemap.xml
